@@ -1,0 +1,723 @@
+{
+  "name": "Unpunks on Ethereum",
+  "description": "33 undead punks, cursed to wander the Ethereum blockchain forever",
+  "total_supply": "33",
+  "logo_image_uri": "https://i.ibb.co/qCdNvpc/PFP.png",
+  "banner_image_uri": "https://i.ibb.co/w7yjKVH/banner.png",
+  "background_color": "#c8ff06",
+  "twitter_link": "https://twitter.com/unpunks_nft",
+  "website_link": "",
+  "discord_link": "",
+  "collection_items": [
+    {
+      "ethscription_id": "0xfe5e4a793df3cb33257c94e1dcec5a22a986d8916a9a5e62be327a098d53776d",
+      "name": "Unpunk #1",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 1,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "1/1"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Undead Noun"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x03f1b65083f54c60e5637a6fa99995219c8f1edb4c25092a86d1d07bf836274c",
+      "name": "Unpunk #2",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 2,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "1/1"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Licked a Toadz"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x8d82d959edf519ee6a42b1b8ce94471b093e5140b83bc7401657a781d3565c11",
+      "name": "Unpunk #3",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 3,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "1/1"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Ice Cold Larva"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xc1021490cc769097412938e853819595f895e5f0dc1e2713bead3e4a7a7a4686",
+      "name": "Unpunk #4",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 4,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Hoodie Black"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Luxurious Beard"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xc69826a65e0b08943733c730b12186750343d23edd27e65e42301935c3ddf86f",
+      "name": "Unpunk #5",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 5,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Headphones"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Gum"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x5beca89e14b1786a2b8d160d9b57b455a7623b1e7179165ae191f66adf365aec",
+      "name": "Unpunk #6",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 6,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Torch"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Blue Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x64070e20d6a3589a66aa89b60ad1c6abb985a7d3a673d74b2951b31b6296ff7e",
+      "name": "Unpunk #7",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 7,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Halo"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Green Shirt"
+        },
+        {
+          "trait_type": "Bling",
+          "value": "Gold Chain"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xe318a7172e8a40449aeaf49f3ca5d1f60a3cb1b9350cf26361ccff53591e796c",
+      "name": "Unpunk #8",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 8,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "VVR"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Black Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x808a12e22730f40cd0173f1803db1a97d9d73b9a01b00f4b3359f70783790ce2",
+      "name": "Unpunk #9",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 9,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Hair",
+          "value": "Samurai"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Magic Smoke"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Blue Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x987bbe6a13a505f78692be89d5d1f7fc36d359e7347be22ee8af63830d57b1c0",
+      "name": "Unpunk #10",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 10,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Paper Boy"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Squiggle Jaw"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xc56fa568235e867a877aced5bcf0849aced4c65fa16e44c46c4a8ea30559f679",
+      "name": "Unpunk #11",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 11,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Nounish Red"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x9823a338234dd42b661ac9ba69a42ba75adb7c8a5bb8bc77feb05569bb296630",
+      "name": "Unpunk #12",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 12,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Beanie Red"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Red Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x1c204da4e31529096d02cf9b4d8e53e3215ccfb4122133ce2e72c3c810c531b4",
+      "name": "Unpunk #13",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 13,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Hoodie Oddities"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xc2865db6b2e74fcb53558eda2925a959387fcf4e4adee25d16a73057c46d755c",
+      "name": "Unpunk #14",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 14,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Beanie Black"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Bandana Black"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x098b4e95f638b83a561e7828d844d92066bae68b984259ceb2abf5a2456f87f0",
+      "name": "Unpunk #15",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 15,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Infected"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "Cyclops Dead Eye"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Black Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xa7da6cf1d5d346e4628a8f58b0cb8f1ba05edfb9c12c0bf3ba84c2b6a3f0300f",
+      "name": "Unpunk #16",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 16,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Headband Green"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Green Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xdac6f99e98a3d5078dc2b211f6251ab8edde499066a714e436bac07dffeeafe3",
+      "name": "Unpunk #17",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 17,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "Nounish"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x3d0ac63a91989a1e8deee18651c61b5c0ddc04a5128d9f3b0401613669000720",
+      "name": "Unpunk #18",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 18,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Hoodie Camo"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xc77ce0848eff0ec6a6a997056826199e6f8b4abd2746e1b340577a64caa30f97",
+      "name": "Unpunk #19",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 19,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Dad Cap Black"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Luxurious Beard"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x7fc46daf91cc7a0209c10901e3cf5d2d46b59667914490aeca0c47c60d70b186",
+      "name": "Unpunk #20",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 20,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Hair",
+          "value": "Mo Red"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Red Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x3046ef835641794c3df7e03abc799aae7961cbb7479d973f23c638afe60ff4e7",
+      "name": "Unpunk #21",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 21,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Kintsugi"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x042b6ba06ba2287a8b1c17c016f8172c4fe0fcf8e5d8aa72510c2dd3dc3877b8",
+      "name": "Unpunk #22",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 2,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Hoodie Cool Blue"
+        },
+        {
+          "trait_type": "Bling",
+          "value": "Gold Chain"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xef836aa89cfe496e5bb0c2936a82189dd434bf9fc24b5ce3cc4b9d06d87e7134",
+      "name": "Unpunk #23",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 23,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Magic Smoke"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "God Mode"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xf806bf659059b0fb9554649e03d0dc5c405b88f5bfaa60c850e1a916bf9348f3",
+      "name": "Unpunk #24",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 24,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Tough Guy Shades"
+        },
+        {
+          "trait_type": "Face",
+          "value": "Aura"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Black Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xe1fa7c981f6151a3d3799de4f658902f59a8aaf101544e4e51629ad4e0e6bb72",
+      "name": "Unpunk #25",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 25,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Protovisor"
+        },
+        {
+          "trait_type": "Hair",
+          "value": "Silver"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Blue Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x10ec8e3089699e730b1568c033141cb0e550a6ff73b6e76f0ec5ad515f63e3a0",
+      "name": "Unpunk #26",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 26,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Hair",
+          "value": "Punk"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "Cyclops Green"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x359e1998a06c288f8e196daa72a12547be9728907e84b4b654682fffd262d722",
+      "name": "Unpunk #27",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 27,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Blue Noggles"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Blue Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xceb973fe552cab21461a8ddd2af1b34529f5ccac7d52a32ab0fe0785f51503cf",
+      "name": "Unpunk #28",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 28,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Pyro"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Patch"
+        },
+        {
+          "trait_type": "Hair",
+          "value": "Wild Hair"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xdeb3aca46e4d789f0450644adb41df12d7b2e3ee73f4399103fb2e173fa47f61",
+      "name": "Unpunk #29",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 29,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Blue Laser"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xa5ad5c738a6725c64ce1d62abcae69b5994a5639421f977276f0d388381d70c0",
+      "name": "Unpunk #30",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 30,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "Cross Eyed"
+        }
+        {
+          "trait_type": "Tops",
+          "value": "Yellow Shirt"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x68c5871808b4c655d6438c0f7c31e0532532e5d368dd11a566a627c6b6803a1a",
+      "name": "Unpunk #31",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 31,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Hoodie X-Copy"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0x121c0a1f25a53fa5847341ed1c5a0672b29c329b0bd7b95ef53890d57c263bb9",
+      "name": "Unpunk #32",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 32,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Undead"
+        },
+        {
+          "trait_type": "Headwear",
+          "value": "Army Cap"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "Nounish"
+        }
+      ]
+    },
+    {
+      "ethscription_id": "0xf36e07559521391ccf468c5faacef49ecb909e388feb90d0df473cd7f26c003c",
+      "name": "Unpunk #33",
+      "description": "",
+      "external_url": "",
+      "background_color": "",
+      "item_index": 33,
+      "item_attributes": [
+        {
+          "trait_type": "Type",
+          "value": "Wight"
+        },
+        {
+          "trait_type": "Eyewear",
+          "value": "Bandit Obvious"
+        },
+        {
+          "trait_type": "Hair",
+          "value": "Quiff"
+        },
+        {
+          "trait_type": "Tops",
+          "value": "Black Shirt"
+        }
+      ]
+    }
+  ]
+}
